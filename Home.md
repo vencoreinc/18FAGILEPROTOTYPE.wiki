@@ -1,1 +1,1 @@
-Welcome to the 18FAGILEPROTOTYPE wiki!
+Evidence artifacts are available in the [Evidence Folder](https://github.com/vencoreinc/18FAGILEPROTOTYPE/tree/master/evidence). The Evidences are also listed in the menu on the right for easy access. The numbering follows the Appendix E spreadsheet.
