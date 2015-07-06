@@ -8,7 +8,6 @@ Those testing the application logged any issues in TFS. The team members then as
 Each commit to GitHub triggered a build in Jenkins Continuous Integration (CI). Jenkins CI is an automated Continuous Integration server, which was administered and managed by the Configuration Management team. Each successful build in Jenkins CI triggered the suite of unit testing, deployment, and integration testing. Successful builds were baselined through the use of Git tags, which were automatically created in GitHub as part of the build. Each tag relating the code to a specific build, and each build to a list of changes.  Each successful build also packaged the application for final release.
 
 * GitHub Repository used for Prototype
- 
 ![Github Repository] (https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-m/Evidence-M-1.png)
 
 
@@ -17,5 +16,4 @@ Each commit to GitHub triggered a build in Jenkins Continuous Integration (CI). 
 
 
 * Kanban Board used to track new, active, resolved, and closed User Stories
-
 ![Evidence-M-3](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-m/Evidence-M-3.png?raw=true)
