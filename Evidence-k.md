@@ -7,10 +7,6 @@ We have used [Mocha](http://mochajs.org/) framework for writing unit test cases.
 
 Following are the instruction on how to run unit test from the source
 
-* Clone git repository to a directory 
-* Change directory to vencoredemo/development/src 
-* Run grunt unitTest task form command line
-
 ```
 git clone https://github.com/vencoreinc/18FAGILEPROTOTYPE.git vencoredemo
 cd vencoredemo/development/src
