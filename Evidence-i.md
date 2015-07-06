@@ -9,7 +9,7 @@ We have implemented the application using open source technologies for backend, 
  * [Express](http://expressjs.com/) is the web framework for Node.js
 * Unit Testing:
  * [Mocha](http://mochajs.org/) - Used for writing unit tests framework for node.js
-* Fontend:
+* Frontend:
  * [HTML5](http://www.w3.org/TR/html5/) 
  * [Bootstrap](http://getbootstrap.com/) - Used for developing responsive webpages
  * [Angularjs](https://angular.io/) - Used for binding the view and model 
