@@ -25,4 +25,4 @@ We have implemented the application using open source technologies for backend, 
 * Code Scan
  * [NodeScanJS](http://opensecurity.in/nodejsscan/) - Used for Static Code Analyzer of the project
 * IaaS/PaaS
- * [AWS EC2](http://aws.amazon.com/ec2/)
+ * [AWS EC2](http://aws.amazon.com/ec2/) - Used for application hosting
