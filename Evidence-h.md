@@ -7,8 +7,8 @@ The Vencore Design Team approached the design of the prototype application with 
 * Home page as displayed on a Computer screen
 ![Evidence-H-1](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-h/Evidence-H-1.jpg?raw=true)
 
-* Map View as displayed on different form factors and browsers (Safari on iPad, Chrome on Samsung Galaxy, Safari on iPhone 5) 
+* Map View as displayed on different form factors and browsers (Safari on iPad, Chrome on Samsung Galaxy, Chrome on iPhone 5) 
 ![Evidence-H-2](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-h/Evidence-H-2.jpg?raw=true) 
 
-* Search Results page as displayed on different form factors and browsers (Safari on iPad, Chrome on Samsung Galaxy, Safari on iPhone 5) 
+* Search Results page as displayed on different form factors and browsers (Safari on iPad, Chrome on Samsung Galaxy, Chrome on iPhone 5) 
 ![Evidence-H-3](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-h/Evidence-H-3.jpg?raw=true)
