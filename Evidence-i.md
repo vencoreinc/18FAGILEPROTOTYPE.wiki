@@ -24,5 +24,7 @@ We have implemented the application using open source technologies for backend, 
  * [Docker](https://www.docker.com/) - LxC container for deploying the application Prototype
 * Code Scan
  * [NodeScanJS](http://opensecurity.in/nodejsscan/) - Used for Static Code Analyzer of the project
+* 508 Compliance
+ * [ACCVerify](http://warc.calpoly.edu/accessibility/accverify.html) - Used for verifying 508 compliance
 * IaaS/PaaS
  * [AWS EC2](http://aws.amazon.com/ec2/) - Used for application hosting
