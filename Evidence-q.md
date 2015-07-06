@@ -7,8 +7,6 @@ The team successfully installed the tools required to design, develop, build, an
 
 Our DevOps engineer extended our existing DevOps environment to use GitHub for source control, Jenkins for Continuous Integration, Grunt for builds and invoking unit tests, Mocha test framework for REST API unit testing, Docker for containerization, and Protractor framework for integration testing. We use the AWS cloud (IaaS) to provision the required PaaS services by deploying the application as a Docker file to an AWS EC2 instance.
 
-•	The following screenshots illustrate our build process and tools
-
+* The following screenshots illustrate our build process and tools
 ![Evidence-Q-1](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-q/Evidence-q-1.png?raw=true)
-
 ![Evidence-Q-2](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-q/Evidence-q-2.png?raw=true)
