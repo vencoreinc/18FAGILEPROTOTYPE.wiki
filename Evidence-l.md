@@ -11,13 +11,13 @@ CI steps are outlined below:
 * GitHub notifies the Jenkins CI server 
 * Jenkins pulls the code from GitHub
 * Jenkins runs unit tests
- * Success: Create a dist directory and copies the archive file and configuration files to it
+ * Success: Create a "dist" directory and copies the archive file and configuration files to it
  * Fail: Stop and notify the dev team
 * Jenkins runs dockerfile to create a new container on AWS
  * Success: Deploy and start the application
  * Fail: Stop and notify the dev team
 * Jenkins starts the Selenium server and runs integration test cases
- * Success: Creates a tag applies to the GitHub repository and deploys the application to QC server
+ * Success: Creates a tag, applies to the GitHub repository and deploys the application to QC server
  * Fail: Stop and notify the developers
 
   
