@@ -18,7 +18,7 @@ The Product Manager made all decisions regarding the acceptability of the produc
 
 ![Evidence-A-3](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-a/Evidence-A-3.png?raw=true)
  
-• Picture of White Board with Team Assignments and Alternatives resulting from above meeting
+• Picture of Whiteboard with Team Assignments and Alternatives resulting from above meeting
 
 ![Evidence-A-4](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-a/Evidence-A-4.png?raw=true)
 
