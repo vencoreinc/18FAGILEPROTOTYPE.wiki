@@ -2,10 +2,11 @@
 
 ####k. Wrote unit tests for their code
 
+The team utilized [Mocha](http://mochajs.org/) framework for writing unit test cases. These test cases are written in test.js file and provide the ability run as a separate task, or as part of the continuous integration build process using Grunt tasks. 
 
-We have used [Mocha](http://mochajs.org/) framework for writing unit test cases. The test cases are written in test.js file and has 2 test cases. The test case can run as a separate task or as part of build process  using Grunt tasks. The test cases are located in [Github](https://github.com/vencoreinc/18FAGILEPROTOTYPE/tree/master/development/src/test) repository. 
+The test cases are currently located in [Github](https://github.com/vencoreinc/18FAGILEPROTOTYPE/tree/master/development/src/test) repository.
 
-Following are the instruction on how to run unit test from the source
+Following are the instructions on how to run unit tests from the source
 
 ```
 git clone https://github.com/vencoreinc/18FAGILEPROTOTYPE.git vencoredemo
@@ -13,4 +14,4 @@ cd vencoredemo/development/src
 grunt unitTest
 ```
 
-Also continues integration process will run these unitTest as part of build process. Additional details are provided in [Evidence-l](https://github.com/vencoreinc/18FAGILEPROTOTYPE/wiki/Evidence-l).
+Additional details on the continuous integration process are provided in [Evidence-l](https://github.com/vencoreinc/18FAGILEPROTOTYPE/wiki/Evidence-l).
