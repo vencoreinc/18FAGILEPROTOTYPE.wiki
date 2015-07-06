@@ -1,3 +1,4 @@
+![](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/vencore_letterhead.jpg)
 Evidence artifacts are available in the [Evidence Folder](https://github.com/vencoreinc/18FAGILEPROTOTYPE/tree/master/evidence). The Evidences are also listed in the menu on the right for easy access. The numbering follows the Appendix E spreadsheet.
 
 a. [Assigned one leader and gave that person authority and responsibility and held that person accountable for the quality of the prototype submitted.](https://github.com/vencoreinc/18FAGILEPROTOTYPE/wiki/Evidence-a)  
