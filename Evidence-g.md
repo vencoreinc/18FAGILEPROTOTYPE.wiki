@@ -13,7 +13,7 @@ The Product Manager worked with representative group of consumers who purchase f
 * Getting feedback from group on prototype
 ![Evidence-G-3](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-g/Evidence-G-3.jpg?raw=true)
 
-* Revised lean UI screen and search slider 
+* Revised lean UI screen and search slider                        
 ![Evidence-G-4](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-g/Mobile_Search_Demo.gif?raw=true)
 
 * Future Roadmap sketch idea of mobile UI with Group by sorting 
