@@ -21,4 +21,4 @@ Each commit to GitHub triggered a build in Jenkins Continuous Integration (CI). 
 
 * Team Velocity Chart
 ![Evidence-M-4](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-m/Evidence-M-4.png?raw=true)
-There were a total of 10 sprints with most sprints having an average velocity of 20. In Sprint 7, the velocity was less at 12, than other sprints due to the project scale down for the expected delivery at the original due date, and the resultant re-energizing of the team. This led to generation of additional user stories and incorporating them in the product backlog.   
+There were a total of 10 sprints with most averaging a velocity of 20. In Sprint 7, the velocity was 12 due to the project ramp-down in preparation for the original delivery date.  Once extension was issued, this enabled the team to re-scope backlog items into the release. 
