@@ -7,17 +7,13 @@ It was determined that the single point of responsibility for the final product 
 The Product Manager made all decisions regarding the acceptability of the product and worked with the Delivery Manager and Team to address product issues and quality.
 
 * May 25th Management Meeting Minutes – Discuss Proposal response team and preliminary technical team and alternatives
-
 ![Evidence-A-1](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-a/Evidence-A-1.png?raw=true)
 
 * Email from VP Victor Lau indicating the Proposal Manager, Agile Coach (Scrum Master), and Technical Lead
-
 ![Evidence-A-2](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-a/Evidence-A-2.png?raw=true)
  
 * Team Assignment Meeting with Sr. Management, Product Manager, Delivery Manager, Proposal Manager, and Technical Architect
-
 ![Evidence-A-3](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-a/Evidence-A-3.png?raw=true)
  
 * Picture of Whiteboard with Team Assignments and Alternatives resulting from above meeting
-
 ![Evidence-A-4](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-a/Evidence-A-4.png?raw=true)
