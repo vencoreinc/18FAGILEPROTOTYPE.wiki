@@ -35,6 +35,5 @@ The delivery team then iteratively delivered a working prototype through multipl
 
 * Demonstration and feedback gathering session 
 ![Evidence-D-6](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-d/Evidence-D-6.jpg?raw=true)
-
 ![Evidence-D-7](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-d/Evidence-D-7.jpg?raw=true)
 
