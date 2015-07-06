@@ -3,7 +3,7 @@
 ####k. Wrote unit tests for their code
 
 
-We have used [Mocha](http://mochajs.org/) framework for writing unit test cases. The test cases are written in test.js file and has 2 test cases. The test case can run as a separate task or as part of build process  using Grunt tasks. The test cases are located in [Github](https://github.com/venuduggireddy/vfdademo/tree/master/test). 
+We have used [Mocha](http://mochajs.org/) framework for writing unit test cases. The test cases are written in test.js file and has 2 test cases. The test case can run as a separate task or as part of build process  using Grunt tasks. The test cases are located in [Github](https://github.com/vencoreinc/18FAGILEPROTOTYPE/tree/master/development/src/test). 
 
 Following are the instruction on how to run unit test from the source
 
@@ -12,7 +12,7 @@ Following are the instruction on how to run unit test from the source
 * Run grunt unitTest task form command line
 
 ```
-git clone https://github.com/venuduggireddy/vfdademo.git vencoredemo
+git clone https://github.com/vencoreinc/18FAGILEPROTOTYPE.git vencoredemo
 cd vencoredemo/development/src
 grunt unitTest
 ```
