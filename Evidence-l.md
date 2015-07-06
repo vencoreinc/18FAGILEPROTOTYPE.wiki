@@ -31,4 +31,4 @@ CI steps are outlined below:
 ![Github Tags](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-l/Evidence-l-3.png)
 
 * DevOps Process 
-* ![DevOps](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-l/DevOps_-_Jenkins_CI.gif)
+           ![DevOps](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-l/DevOps_-_Jenkins_CI.gif)
