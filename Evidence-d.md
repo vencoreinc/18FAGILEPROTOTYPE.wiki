@@ -2,7 +2,7 @@
 
 ####d. Used at least three “human-centered design” techniques or tools
 
-Our Product Manager worked with representative consumers who purchase food, devices, and drugs that may be impacted by product recalls.  The following lists some of the “human-centered design” techniques or tools used.
+Our Product Manager worked with representative group consumers who purchase food, devices, and drugs that may be impacted by product recalls.  The following lists some of the “human-centered design” techniques or tools used.
 
 #####Discover / Inspiration Phase 
 ######*Techniques / Tools used: Frame Design Challenge, Group Interview, and Draw It*
