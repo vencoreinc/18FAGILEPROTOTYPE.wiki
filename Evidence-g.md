@@ -2,7 +2,7 @@
 
 ####g. Used an iterative approach, where feedback informed subsequent work or versions of the prototype
 
-The Product Manager worked with representative group of consumers who purchase food, devices, and drugs that may be impacted by product recalls. The group provided feedback on the prototype flow, presentation and responsiveness which was then prioritized in the backlog by the Product Manager for the delivery team to implement.  This was an iterative process, as changes were made the Product Manager would re-review with the group to demonstrate the product and gather more feedback to further refine and enhance the product.  The following pictures are a sampling of the products iterative progression and refinement.
+The Product Manager worked with representative group of consumers who purchase food, devices, and drugs that may be impacted by product recalls. The group provided feedback on the prototype flow, presentation and responsiveness which was then prioritized in the backlog by the Product Manager for the delivery team to implement.  This was an iterative process, as changes were made the Product Manager would re-review with the focus group to demonstrate the product and gather more feedback to further refine and enhance the product.  The following pictures are a sampling of the products iterative progression and refinement.
 
 * Initial summary screens and search feature
 ![Evidence-G-1](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-g/Evidence-G-1.png?raw=true)
