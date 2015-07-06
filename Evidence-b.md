@@ -4,7 +4,6 @@
 Once the 18F RFQ was released, senior management and selected leads met to discuss the resource needs for the response and prototype development. The RFQ response requirements were analyzed, technology and tool alternatives were discussed, and a list of available knowledgeable resources was developed. 
 
 * Team Assignment Meeting with Sr. Management, Product Manager, Delivery Manager, Proposal Manager, and Technical Architect
-
 ![Evidence-B-1](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-b/Evidence-b-1.png?raw=true)
 
 Due to the original deadline of a little over 7 days, it was determined that the team composition would consist of the Product Manager, the Agile Coach, the Delivery Manager, the Technical Architect, the Security Engineer, the Visual Designer, several Front End Developers, a Back End Developer, and a DevOps Engineer. 
