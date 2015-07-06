@@ -3,10 +3,10 @@
 ####c. Understand what people need, by including people in the prototype development and design process
 Our Product Manager worked with representative set of consumers who purchase food, devices, and drugs that may be impacted by product recalls. The focus group reviewed the OpenFDA API data available during the inspiration phase of our human-centered design approach and determined that the product needed to increase consumer’s awareness of recalls distributed in their geographical area of interest. The User Interface (UI) needed to be innovative and easy to use while delivering valuable public safety information.  The focus group was not part of the delivery team.  We started off with a visioneering whiteboard session of ideas for the data and then sketched screen designs and flows on the whiteboard to see what was possible. The team requested the product features should include:
 
-1. Ability to filter data 
-2. Geographical representation of product distribution areas
-3. Ability to link geographical map to product summary recall data
-4. Ability to drill down to specific product recall events
+  1. Ability to filter data 
+  2. Geographical representation of product distribution areas
+  3. Ability to link geographical map to product summary recall data
+  4. Ability to drill down to specific product recall events
 
 * Whiteboard - brainstorming session of possible product ideas using the OpenFDA APIs
 
