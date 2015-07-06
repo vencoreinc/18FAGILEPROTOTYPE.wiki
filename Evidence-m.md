@@ -17,3 +17,5 @@ Each commit to GitHub triggered a build in Jenkins Continuous Integration (CI). 
 
 * Kanban Board used to track new, active, resolved, and closed User Stories
 ![Evidence-M-3](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-m/Evidence-M-3.png?raw=true)
+
+* Team Velocity Chart
