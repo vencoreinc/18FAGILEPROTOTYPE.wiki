@@ -8,14 +8,14 @@ We have implemented the application using open source technologies for backend, 
  * [Node.js](https://nodejs.org/) is the application platform 
  * [Express](http://expressjs.com/) is the web framework for Node.js
 * Unit Testing:
- * [Mocha](http://mochajs.org/) - Used for writing Unit tests framework for node.js
+ * [Mocha](http://mochajs.org/) - Used for writing unit tests framework for node.js
 * Fontend:
  * [HTML5](http://www.w3.org/TR/html5/) 
  * [Bootstrap](http://getbootstrap.com/) - Used for developing responsive webpages
  * [Angularjs](https://angular.io/) - Used for binding the view and model 
  * [Google Charts](https://developers.google.com/chart/interactive/docs/gallery/geochart) - MapView component
 * Integration Testing:
- * [Protractor](https://angular.github.io/protractor/#/) - Used for writing Functoinal Tests for AngularJS
+ * [Protractor](https://angular.github.io/protractor/#/) - Used for writing functional tests for AngularJS
  * [PhantomJS](http://phantomjs.org/) - Headless browser for running Protractor tests with Jenkins
 * DevOps:
  * [Jenkins](https://jenkins-ci.org/) - Used for Continuous Integration
