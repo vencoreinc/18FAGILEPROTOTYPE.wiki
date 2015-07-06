@@ -5,14 +5,28 @@
 Install instructions are provided in the README.MD file at the following URL
 https://github.com/vencoreinc/18FAGILEPROTOTYPE/tree/master/dist
 
-### Install application on another machine (non-docker):
-1. Make sure you have nodejs, npm, pm2, grunt-cli and git installed.
-2. Clone vencore git repository to local folder.
+### Installing the application on another machine (non-Docker):
 
- ```sudo git clone https://github.com/vencoreinc/18FAGILEPROTOTYPE/vfdademo.git```
+### Pre-Requisites:
+1. node.js (v.0.12.4)
+2. npm
+3. pm2 
+4. grunt-cli (v.0.4.5)
+5. git
 
-3. Change to folder "18FAGILEPROTOTYPE/vfdademo" and execure the following command to start the application on port 80. If port 80 is not available update 80 to avialble port in the following command before executing it.
+### Install instructions
+1. Clone Vencore git repository to local folder "vencoredemo"
 
-	   sudo PORT="80" pm2 start app.js
+		git clone https://github.com/vencoreinc/18FAGILEPROTOTYPE.git vencoredemo
 
-4. test the application using url ```http://<Host IP or DNS>:<application port> ```  eg: http://192.162.1.1:80
+2. Change to folder "vencoredemo/development/src" and execute the following command to start the application on port 8080.  
+	_If port 8080 is not available update 8080 to available port in the following command before executing it._
+
+		sudo PORT="8080" pm2 start app.js
+		
+
+3. Test the application using the below URL replacing the appropriate values
+
+		http://<Host IP or DNS>:<application port>  eg: http://192.162.1.1:8080
+		
+		
