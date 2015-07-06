@@ -7,7 +7,7 @@ Our Product Manager worked with representative consumers who purchase food, devi
 #####Discover / Inspiration Phase 
 ######*Techniques / Tools used: Frame Design Challenge, Group Interview, and Draw It*
 
-The Product Manager worked with representative set of consumers who purchase food, devices, and drugs that may be impacted by product recalls.  The group framed the design challenge after reviewing the OpenFDA API data available and determined the product needed to increase consumer’s awareness of product recalls distributed in geographical area of interest as determined by the consumer. Additionally, the product needed to have an intuitive and responsive User Interface(UI) that is easy to navigate on desktops and mobile devices.  The Product Manager then led the group in a discussion and brainstorming session to further define their design challenge product idea.  The group collaborated together by writing and drawing ideas on the whiteboard. 
+The group framed the design challenge after reviewing the OpenFDA API data available and determined the product needed to increase consumer’s awareness of product recalls distributed in geographical area of interest as determined by the consumer. Additionally, the product needed to have an intuitive and responsive User Interface(UI) that is easy to navigate on desktops and mobile devices.  The Product Manager then led the group in a discussion and brainstorming session to further define their design challenge product idea.  The group collaborated together by writing and drawing ideas on the whiteboard. 
 
 * Whiteboard brainstorming possible product ideas
 ![Evidence-D-1](https://github.com/vencoreinc/18FAGILEPROTOTYPE/blob/master/evidence/Evidence-d/Evidence-D-1.jpg?raw=true)
