@@ -22,3 +22,5 @@ We have implemented the application using open source technologies for backend, 
  * [Grunt](http://gruntjs.com/) is used for build and archiving
  * [Selenium](http://www.seleniumhq.org/)
  * [Docker](https://www.docker.com/)
+* Code Scan
+ *NodeScanJS
