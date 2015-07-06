@@ -17,3 +17,4 @@ The delivery team then iteratively delivered a working prototype through multipl
 * Demonstration and feedback gathering session
 ![Evidence F-3](https://github.com/vencoreinc/18FAGILEPROTOTYPE/raw/master/evidence/Evidence-d/Evidence-D-6.jpg)
 
+The prototypes were run through ACCVerify 508 compliance testing tool for 508 compliance. Any non-compliance items found will be added to the future product backlog.
