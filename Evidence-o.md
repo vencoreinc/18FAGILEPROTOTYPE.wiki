@@ -12,7 +12,7 @@ These instructions were tested on ubuntu 14.04.1 LTS operating system with node.
 1. Linux OS (Vencore used Ubuntu 14.04.1 LTS with nodejs version 0.12.4)
 2. Docker client 1.2.0 is installed
 3. Docker daemon 1.2.0 is installed
-4. Git and gZip are installed
+4. Git and gzip are installed
 4. Execute the following command to check if Docker client and daemon are available    
 
                sudo docker version
