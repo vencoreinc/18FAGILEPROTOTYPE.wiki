@@ -8,14 +8,14 @@ https://github.com/vencoreinc/18FAGILEPROTOTYPE/tree/master/dist
 ### Installing the application on another machine (non-Docker):
 
 ### Pre-Requisites:
-1. node.js (v.0.12.4)
+1. node (v.0.12.4)
 2. npm
 3. pm2 
 4. grunt-cli (v.0.4.5)
 5. git
 
 ### Install instructions
-1. Clone Vencore git repository to local folder "vencoredemo"
+1. Clone Vencore GitHub repository to a local folder "vencoredemo"
 
 		git clone https://github.com/vencoreinc/18FAGILEPROTOTYPE.git vencoredemo
 
